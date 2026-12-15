@@ -1,0 +1,57 @@
+<%- include('partials/header.ejs'); -%>
+<div class="container main-content my-5">
+    <!--Iterate and show all book review records-->
+    <% if (!locals.books) { %>
+        <p>No book reviews found, please create a new book reviews!</p>
+    <% } else { %>
+        <!--Button panel to sort book reviews using Javascript-->
+        <div class="content-header">
+            <% if (locals.books.length <= 1) { %>
+                <p>Book count: <span class="fw-bold"><%= locals.books.length %></span></p>
+            <% } else { %>
+                <p>Books read: <span class="fw-bold"><%= locals.books.length %></span></p>
+            <% } %>
+            <p>Want to see what I think of the books I have read? Click on any of these books to see a detailed explanation below!</p>
+            <form class="sort-input" action="/" method="GET">
+                <select class="sort-dropdown" name="sort">
+                    <option value="score">Highest Rated</option>
+                    <option value="recent">Most Recent</option>
+                    <option value="oldest">Oldest</option>
+                </select>
+                <button class="btn sort-button" type="submit"><i data-lucide="arrow-down-wide-narrow"></i>Sort</button>
+            </form>
+        </div>
+
+        <div class="book-list">
+            <% locals.books.forEach(book => { %>
+            <div class="book-review">
+                <div class="book-review-title d-flex justify-content-center">
+                    <a href="/view/<%= book.id %>">
+                        <img src="https://covers.openlibrary.org/b/isbn/<%= book.isbn %>-M.jpg" />
+                        <h3><%= book.title %></h3>
+                    </a>
+                </div>
+                <div class="book-review-details">
+                        <h4>Author(s): <%= book.author %></h4>
+                        <h4 class="d-flex justify-content-center align-items-center gap-2">
+                            Score: <%= book.score %>/5 <i data-lucide="star" fill="yellow"></i></h4>
+                        <h4>Date Read: <%= book.review_date %></h4>
+                    <!--Edit and delete buttons-->
+                    <div class="d-flex flex-column flex-md-row justify-content-md-center gap-2">
+                        <a href="/edit/<%= book.id %>" class="btn btn-secondary" role="button">
+                            <i data-lucide="pencil"></i>Edit
+                        </a>
+                        <form action="/delete/<%= book.id %>" method="POST">
+                            <button class="btn btn-danger w-100" type="submit">
+                                <i data-lucide="trash"></i>Delete
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <% }) %>
+        </div>
+    <% } %>
+</div>
+
+<%- include('partials/footer.ejs'); -%>

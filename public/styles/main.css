@@ -1,0 +1,334 @@
+/* Main styling */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.main-background {
+  background-image: url("/images/book-shelf-background.jpg");
+}
+
+.main-content {
+  padding: 2rem;
+  background-color: white;
+  border: 1rem solid white;
+  border-radius: 1rem;
+}
+
+/* Styling for the header */
+.navigation {
+  background-color: darkolivegreen;
+}
+
+.header-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.header-logo h1 {
+  color: #f5c527;
+  text-align: center;
+}
+
+.back-button {
+  text-decoration: none;
+  color: inherit;
+}
+
+.header-buttons {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 1rem;
+  gap: 1rem;
+}
+
+.header-buttons .btn-primary {
+  --bs-btn-bg: #f5c527;
+  --bs-btn-border-color: #f5c527;
+  --bs-btn-color: #000000;
+
+  --bs-btn-hover-bg: #c09b23;
+  --bs-btn-hover-border-color: #c09b23;
+  --bs-btn-hover-color: #ffffff;
+}
+
+/* Styling for footer */
+
+.footer {
+  background-color: darkolivegreen;
+  color: white;
+}
+
+.footer-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.nav-link {
+  color: white;
+}
+
+.nav-link:hover {
+  color: #f5c527;
+}
+
+/* Styling for book listings shown on main page */
+
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.book-review {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 250px;
+  max-width: 100%;
+  text-align: center;
+  border: 0.25rem solid gold;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+.book-review-title a h3 {
+  color: black;
+  text-decoration: underline;
+  text-decoration-color: white;
+}
+
+.book-review-title a img {
+  height: 300px;
+  width: auto;
+}
+
+.book-review-details {
+  margin-top: auto;
+}
+
+.book-review-details h4 {
+  font-weight: 400;
+}
+
+.content-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+/* Styling for sort by selection */
+
+.sort-input {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.sort-dropdown {
+  border-radius: 1rem;
+}
+
+.sort-button {
+  --bs-btn-bg: #f5c527;
+  --bs-btn-border-color: #f5c527;
+  --bs-btn-color: #000000;
+
+  --bs-btn-hover-bg: #c09b23;
+  --bs-btn-hover-border-color: #c09b23;
+  --bs-btn-hover-color: #ffffff;
+}
+
+/* Styling for create and edit page input forms */
+
+.input-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.book-input-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.book-input-form.input-primary {
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.book-input-form.input-secondary {
+  justify-content: space-evenly;
+}
+
+.book-input-form.input-tertiary {
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 1rem;
+}
+
+.book-input-form.input-tertiary textarea {
+  height: 250px;
+}
+
+input,
+textarea,
+select {
+  border: 0.25rem solid darkolivegreen;
+  border-radius: 0.5rem;
+}
+
+/* Styling for searach form input on the create page */
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  text-align: center;
+}
+
+.book-form {
+  width: 100%;
+  text-align: center;
+}
+
+.book-form .submit-form-button {
+  width: 100%;
+  margin-top: 2rem;
+
+  --bs-btn-bg: #f5c527;
+  --bs-btn-border-color: #f5c527;
+  --bs-btn-color: #000000;
+
+  --bs-btn-hover-bg: #c09b23;
+  --bs-btn-hover-border-color: #c09b23;
+  --bs-btn-hover-color: #ffffff;
+}
+
+/* Styling for the view page, when user is viewing the individual book review. */
+
+.book-details-title {
+  text-align: center;
+}
+
+.book-details-title h2 {
+  margin-bottom: 1rem;
+}
+
+.book-details-title img {
+  height: auto;
+  max-width: 100%;
+}
+
+.book-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 0;
+  margin-top: 1rem;
+}
+
+.book-details p {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.book-details-description {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.book-details-description p {
+  font-size: 1.5rem;
+}
+
+/* Tablet screen size styling */
+@media (min-width: 677px) {
+  .header-buttons {
+    flex-direction: row;
+  }
+
+  .footer-buttons {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Desktop screen size styling */
+@media (min-width: 990px) {
+  .header-buttons {
+    flex-direction: row;
+  }
+
+  .book-review {
+    max-width: calc(33%);
+  }
+
+  .content-header {
+    flex-direction: row;
+  }
+
+  .sort-input {
+    flex-direction: row;
+  }
+
+  .book-input-form {
+    flex-direction: row;
+  }
+
+  .book-form .submit-form-button {
+    width: auto;
+  }
+
+  .book-details {
+    flex-direction: row;
+    text-align: left;
+    gap: 2rem;
+  }
+}
+
+/* Additional styling (not screen size dependant) */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Styling for the about page text */
+
+.text-title {
+  display: block;
+  font-weight: 500;
+}
+
+.requirement {
+  text-align: center;
+  list-style: inside;
+  padding-left: 0;
+}

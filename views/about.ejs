@@ -1,0 +1,110 @@
+<%- include("partials/header.ejs") %>
+
+<div class="container main-content text-center my-5">
+  <!-- About section -->
+  <h1 class="py-3">About</h1>
+  <p>
+    Read a book and want to let people know what you think? Want to write
+    personal notes or provide others with a detailed review of a book?
+    <span class="text-title">Book Marks</span> will help you keep a detailed
+    digital notebook about all the books you have read and share your thoughts
+    with others!
+  </p>
+  <p>
+    Search for books and give them a rating (1 to 5 stars
+    <i data-lucide="star" fill="yellow"></i>) and tell people why these books
+    are rated so high (or low) to you. Edit content as your thoughts on books
+    you have read may have changed and share it with the world!
+  </p>
+  <p>
+    This website is a Capstone project, designed to demonstrate my understanding
+    of Node.Js, Express.Js and Embedded JavaScript (EJS) in conjunction with the
+    Axios HTTP Client to connect and utilise a public API in order to fetch,
+    process and display data. In addition, data processed by the web application
+    must also be retrieved and stored in an SQL database utilising CRUD methods
+    (using PostegreSQL). This project was built complying with the rules,
+    requirements, and guidelines set out in the Udemy Course:
+    <span class="text-title"
+      >The Complete Web Development Bootcamp by Angela Yu
+    </span>
+  </p>
+  <p>
+    The full list of requirements for this project is viewable with this link
+    (requires account):
+    <a
+      href="https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40325688#overview"
+      >See course project overview</a
+    >
+  </p>
+
+  <!-- Requirements section -->
+  <p class="text-title">Below is the list of requirements for this project:</p>
+
+  <!-- Features of project -->
+  <div class="requirement">
+    <p>Features:</p>
+    <ol>
+      <li>
+        Web application should allow the user to create book reviews, showing
+        the book's details and the user's score and notes/review of the book.
+      </li>
+      <li>User should be able to sort the books by rating and recency.</li>
+      <li>
+        Styling: The application should be well-styled and responsive, ensuring
+        a good user experience on both desktop and mobile devices.
+      </li>
+    </ol>
+  </div>
+
+  <!-- Technical requirements of project -->
+  <div class="requirement">
+    <p>Technical Requirements:</p>
+    <ol>
+      <li>
+        Web application will connect to openlibrary.org API to display book
+        covers and the user submitted review from the database.
+      </li>
+      <li>
+        User should be able to perform Create, Read, Update, Delete (CRUD)
+        operations on the data.
+      </li>
+      <li>Implement at least a GET endpoint to interact with the public API</li>
+      <li>
+        Use Axios to send HTTPS requests to the API and handle responses
+        (including error handling).
+      </li>
+    </ol>
+  </div>
+
+  <!-- List of API's used for this project -->
+  <div class="requirement">
+    <p>External software used for this website:</p>
+    <ul>
+      <li>
+        <a href="https://openlibrary.org/dev/docs/api/covers">
+          Openlibrary.org </a
+        >- API is used to retrieve book covers using provided International
+        Standard Book Number (ISBN) Number.
+      </li>
+      <li>
+        <a href="https://www.postgresql.org/"> PostgreSQL</a> - Object-relation
+        database system used to create the SQL database used to store book
+        review data.
+      </li>
+    </ul>
+  </div>
+
+  <!--Any additional libraries used and their implementation within the website-->
+  <div class="requirement">
+    <p>Additional Libraries used:</p>
+    <ul>
+      <li>
+        <a href="https://lucide.dev/icons/">Lucide Icons</a> - Provides icons
+        used throughout the site, such as icons for buttons or related to the
+        book ratings.
+      </li>
+    </ul>
+  </div>
+</div>
+
+<%- include("partials/footer.ejs") %>
